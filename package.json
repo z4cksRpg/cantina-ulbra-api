@@ -1,0 +1,14 @@
+{
+  "name": "cantina-ulbra-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API da cantina com Express, Knex e SQLite3",
+  "scripts": {
+    "start": "node src/server.js",
+    "migrate": "knex migrate:latest",
+    "seed": "knex seed:run",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "express": "^5.1.0", "knex": "^3.1.0", "sqlite3": "^5.1.7" }
+}
